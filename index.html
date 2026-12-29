@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adrián Mindek's self-hosted dashboard. Explore an anonymized demo and learn how the monitoring and service layers fit together.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Northwood · Operating a home server · Adrián Mindek</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1718;color:#edf2e8;font:16px/1.58 system-ui,sans-serif}main,header,footer{max-width:1160px;margin:auto;padding:0 36px}header,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding-top:22px;padding-bottom:22px;border-bottom:1px solid #29433f}header a,footer a{color:#f3e8cd;font-weight:650;text-decoration:none}a{color:#9ce3c1;text-underline-offset:4px}a:hover{color:#ffcb98}a:focus-visible{outline:3px solid #ffbd89;outline-offset:3px}section{margin:56px 0}h1,h2,h3,p,figure{margin:0}h1,h2{font-family:Georgia,serif;color:#fff4d9;font-weight:500;line-height:1.04;letter-spacing:-.043em}h1{font-size:clamp(46px,6.6vw,78px);margin:14px 0 24px;max-width:870px}h2{font-size:clamp(32px,4vw,47px);margin:12px 0 20px}p,figcaption{color:#b4ccc3;max-width:760px}small,.label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.13em;color:#ffbb84}.lead{font-size:19px}.actions{justify-content:flex-start;gap:22px;margin-top:27px}.cta{display:inline-flex;align-items:center;gap:20px;padding:12px 20px;background:#a0e3c3;color:#0b2722;text-decoration:none;border-radius:10px;font-weight:700}.cta:hover{color:#0b1718;background:#ffca9b}.shots{display:grid;grid-template-columns:3fr 1.08fr;gap:20px;align-items:start}.shots img{max-width:100%;width:100%;border:1px solid #3c5950;border-radius:13px;display:block}figcaption{font-size:14px;padding-top:10px}.grid{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0;gap:12px}.card{background:#142726;border:1px solid #2c4740;border-radius:14px;padding:22px}.card h3{margin:8px 0;font-size:19px}.card p{font-size:15px}.card small{color:#92dab6}strong{color:#f6edd6}footer{border-top:1px solid #29433f;padding-top:24px;padding-bottom:45px;font-size:14px}kbd{color:#d8fff1;font:14px monospace;background:#213637;border:1px solid #47625d;border-radius:5px;padding:2px 6px}
+@media(max-width:740px){main,header,footer{padding-left:18px;padding-right:18px}section{margin:36px 0}.grid{grid-template-columns:1fr}.shots{grid-template-columns:1fr;gap:22px}.shots figure:nth-child(2){max-width:300px;justify-self:center}.lead{font-size:17px}.actions{gap:16px}header{font-size:14px}header small{font-size:10px}}
+</style>
+<header><a href="https://github.com/surzo18">Adrián Mindek</a><small>DevOps / Self-hosting</small></header>
+<main>
+<section>
+<span class="label">Northwood · Dashboard case study</span>
+<h1>What needs attention on my home server?</h1>
+<p class="lead">I use a dashboard to find services, check capacity and spot maintenance tasks. Northwood is a public version of that interface with fictional data, recreated from my customized Homepage dashboard.</p>
+<div class="actions"><a class="cta" href="./northwood/">Open the interactive demo <span>↗</span></a><a href="#operations">How the services fit together</a></div>
+</section>
+<section class="shots" aria-label="Dashboard previews">
+<figure><a href="./northwood/desktop.jpg"><img src="./northwood/desktop.jpg" width="1480" height="1160" style="height:auto" alt="Desktop dashboard with storage summaries, service shortcuts and maintenance notices"></a><figcaption>Desktop · The overview puts storage, backups and quick access on one screen.</figcaption></figure>
+<figure><a href="./northwood/mobile.jpg"><img src="./northwood/mobile.jpg" width="390" height="844" style="height:auto" alt="Mobile dashboard with two columns of status cards"></a><figcaption>Mobile · Service groups wrap to fit the screen.</figcaption></figure>
+</section>
+<section id="operations">
+<small>System design</small>
+<h2>Separate the workloads and their checks</h2>
+<p>I run services in Linux containers on Proxmox VE. Keeping monitoring separate from the applications lets me restart an individual service while its checks continue to run.</p>
+<div class="grid">
+<div class="card"><small>01 / Workloads</small><h3>Proxmox VE and LXC</h3><p>Media, development tools and the dashboard have separate containers. That makes it possible to restart or maintain one workload at a time.</p></div>
+<div class="card"><small>02 / Monitoring</small><h3>Availability and capacity</h3><p>Uptime Kuma checks whether a service responds. Storage utilization answers a different question. A service can be online and still be close to running out of space.</p></div>
+<div class="card"><small>03 / Interface</small><h3>Homepage and shortcuts</h3><p>I grouped tools by task and kept the most useful indicators above the shortcuts. An attention panel brings maintenance work back into view.</p></div>
+</div>
+<p><strong>A shared failure mode.</strong> Containers on the same host share its kernel and hardware. If the host goes down, a monitor running there can go down too. An independent external check would cover that gap.</p>
+</section>
+<section>
+<small>Try the interface</small>
+<h2>Explore without server access</h2>
+<p>The interface is in Slovak. Press <kbd>Ctrl K</kbd> and type <strong>cit</strong> to find <strong>Čitáreň</strong>, or open <strong>Údržba</strong> to explore maintenance tools. Cards open explanations inside the demo. All assets are embedded in the demo file. It makes no requests to the home network.</p>
+<div class="actions"><a class="cta" href="./northwood/">Try Northwood <span>↗</span></a><a href="https://github.com/surzo18/surzo18/tree/main/docs/northwood">View demo files</a></div>
+</section>
+</main>
+<footer><a href="https://github.com/surzo18">← GitHub profile</a><a href="https://github.com/surzo18/observability-lab">Explore a separate monitoring lab ↗</a></footer>
+</html>
