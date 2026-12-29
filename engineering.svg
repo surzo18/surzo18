@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="294" viewBox="0 0 1200 294" role="img" aria-labelledby="title desc">
+<title id="title">Adrián Mindek · Full-stack and AI engineering</title>
+<desc id="desc">An agent routes a task to local or hosted models. Both routes feed a shared trace.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#081524"/><stop offset="1" stop-color="#10293b"/></linearGradient>
+ <linearGradient id="path"><stop stop-color="#50f5c2"/><stop offset="1" stop-color="#7cafff"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.25" fill="#85b5d5" opacity=".22"/></pattern>
+ <g id="node"><circle r="16" stroke="#73f5ce" stroke-width="1.8" fill="#113744"/><circle r="6" fill="#7cf9ca"/></g>
+</defs>
+<rect width="1200" height="294" rx="22" fill="url(#bg)"/>
+<rect x="580" width="620" height="294" rx="22" fill="url(#grid)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <g fill="#78f8ce"><path d="M56 59h11v11H56zM72 59h11v11H72zM56 75h11v11H56z"/><path fill="#79acff" d="M72 75h11v11H72z"/></g>
+ <text x="103" y="80" fill="#86f7d3" font-family="Consolas,monospace" font-size="21" font-weight="600" letter-spacing="3">SOFTWARE ENGINEER</text>
+ <text x="50" y="168" font-size="72" font-weight="700" letter-spacing="-2.5" fill="#fcfeff">Adrián Mindek</text>
+ <text x="55" y="225" font-size="32" fill="#d0dfed">Full-stack systems &amp; AI development</text>
+ <g fill="none" stroke="url(#path)" stroke-width="3">
+  <path d="M685 147H790C850 147 818 69 886 69H950C1016 69 999 147 1062 147H1112"/>
+  <path d="M685 147H790C850 147 818 225 886 225H950C1016 225 999 147 1062 147H1112"/>
+ </g>
+ <g fill="#cfe5f5" text-anchor="middle" font-family="Consolas,monospace" font-size="20">
+  <text x="685" y="196">Agent</text><text x="922" y="36">Local</text>
+  <text x="922" y="274">Hosted</text><text x="1112" y="196">Trace</text>
+ </g>
+ <use href="#node" x="685" y="147"/><use href="#node" x="922" y="69"/><use href="#node" x="922" y="225"/>
+ <rect x="1092" y="127" width="40" height="40" rx="11" fill="#142e55" stroke="#84aeff" stroke-width="2"/>
+ <path d="M1099 148h6l4-9 5 17 4-8h7" fill="none" stroke="#9cceff" stroke-width="2.5"/>
+ <circle cx="794" cy="147" r="5" fill="#86f7d3"/><circle cx="1061" cy="147" r="5" fill="#87baff"/>
+</g></svg>
