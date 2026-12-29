@@ -4,11 +4,26 @@ I’m **Adrián**, a senior full-stack engineer based in Slovakia with **7+ year
 
 [LinkedIn](https://www.linkedin.com/in/adrian-mindek/) · [Engineering notes](AI-ENGINEERING.md) · [Stack](#technology-stack) · [Selected projects](#selected-projects) · **Open to remote roles**
 
+## Device updates and systems integration
+
+I worked on a web console for distributing RAUC update bundles to devices. I integrated external systems through their APIs and built an isolated test lab where we could exercise the distribution flow before a rollout.
+
+## Engineering samples
+
+| Project | What to try |
+| --- | --- |
+| [Device Ping](https://github.com/surzo18/device-ping) · Laravel, React | [Send a reading](https://surzo18.github.io/device-ping/) of 0%, then try 101%. The React form uses synthetic devices in the browser demo. |
+| [Booking Engine](https://github.com/surzo18/booking-engine) · Django, PostgreSQL | Book the same room twice at 02:30 when the clocks go back. See how the API distinguishes a repeated hour from a double booking. |
+| [Local Transcribe](https://github.com/surzo18/local-transcribe) · SwiftUI, whisper.cpp | Turn a Slovak recording into timed subtitles on a Mac. Audio processing stays on the device. |
+| [Observability Lab](https://github.com/surzo18/observability-lab) · Docker, Prometheus, Grafana | Run a synthetic checkout incident and watch how the alert window affects firing and recovery. |
+| [Station](https://github.com/surzo18/station-dashboard) · JavaScript | [Replay two incidents](https://surzo18.github.io/station-dashboard/) and see why a healthy API can hide a delayed background job. |
+| [Emberfall](https://github.com/surzo18/Emberfall) · Three.js, WebGL | [Race down a volcano](https://surzo18.github.io/Emberfall/Emberfall.html) or trace a landing from the simulation to the camera. |
+
 ## AI development
 
 I shipped an LLM-powered Telegram chatbot. I work with OpenAI and Anthropic APIs, structured outputs, tool calls and retrieval using embeddings and vector search.
 
-In my self-hosted **Hermes** lab, I route tasks between local models served by **Ollama** and hosted APIs. I use **Langfuse** traces to compare cost per completed task, including retries. [How I choose a model and measure cost →](AI-ENGINEERING.md)
+I used Hermes and Ollama in a local lab to compare local models with hosted APIs. I used Langfuse traces to measure cost per completed task, including retries. [How I choose a model and measure cost →](AI-ENGINEERING.md)
 
 I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and write regression tests. I review the changes and own the release.
 
@@ -21,12 +36,19 @@ I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and w
 ## Technology stack
 
 <table>
-<tr><td><strong>AI development</strong></td><td><img src="./docs/stack/openai.svg" alt="OpenAI" height="32"> <img src="./docs/stack/anthropic.svg" alt="Anthropic" height="32"> <img src="./docs/stack/ollama.svg" alt="Ollama" height="32"> <img src="./docs/stack/claude.svg" alt="Claude Code" height="32"></td></tr>
-<tr><td><strong>Frontend</strong></td><td><img src="./docs/stack/typescript.svg" alt="TypeScript" height="32"> <img src="./docs/stack/react.svg" alt="React" height="32"> <img src="./docs/stack/vuedotjs.svg" alt="Vue.js" height="32"> <img src="./docs/stack/nuxtdotjs.svg" alt="Nuxt" height="32"> <img src="./docs/stack/astro.svg" alt="Astro" height="32"> <img src="./docs/stack/tailwindcss.svg" alt="Tailwind CSS" height="32"></td></tr>
-<tr><td><strong>Backend</strong></td><td><img src="./docs/stack/nodedotjs.svg" alt="Node.js" height="32"> <img src="./docs/stack/php.svg" alt="PHP" height="32"> <img src="./docs/stack/laravel.svg" alt="Laravel" height="32"> <img src="./docs/stack/csharp.svg" alt="C#" height="32"> <img src="./docs/stack/dotnet.svg" alt=".NET" height="32"> <img src="./docs/stack/python.svg" alt="Python" height="32"></td></tr>
-<tr><td><strong>Data</strong></td><td><img src="./docs/stack/postgresql.svg" alt="PostgreSQL" height="32"> <img src="./docs/stack/mysql.svg" alt="MySQL" height="32"> <img src="./docs/stack/redis.svg" alt="Redis" height="32"> <img src="./docs/stack/sqlite.svg" alt="SQLite" height="32"></td></tr>
-<tr><td><strong>Delivery</strong></td><td><img src="./docs/stack/azuredevops.svg" alt="Azure DevOps" height="32"> <img src="./docs/stack/githubactions.svg" alt="GitHub Actions" height="32"> <img src="./docs/stack/gitlab.svg" alt="GitLab CI" height="32"> <img src="./docs/stack/docker.svg" alt="Docker" height="32"></td></tr>
-<tr><td><strong>Infrastructure</strong></td><td><img src="./docs/stack/linux.svg" alt="Linux" height="32"> <img src="./docs/stack/proxmox.svg" alt="Proxmox" height="32"> <img src="./docs/stack/grafana.svg" alt="Grafana" height="32"> <img src="./docs/stack/microsoftazure.svg" alt="Azure" height="32"></td></tr>
+<tr><td><strong>AI development</strong></td><td><img src="./docs/stack/openai.svg" alt="OpenAI" height="32"> <img src="./docs/stack/anthropic.svg" alt="Anthropic" height="32"> <img src="./docs/stack/codex.svg" alt="Codex" height="32"> <img src="./docs/stack/claude.svg" alt="Claude Code" height="32"> <img src="./docs/stack/langfuse.svg" alt="Langfuse" height="32"></td></tr>
+<tr><td><strong>Local AI</strong></td><td><img src="./docs/stack/ollama.svg" alt="Ollama" height="32"> <img src="./docs/stack/hermes.svg" alt="Hermes" height="32"> <img src="./docs/stack/whispercpp.svg" alt="whisper.cpp" height="32"></td></tr>
+<tr><td><strong>Languages</strong></td><td><img src="./docs/stack/typescript.svg" alt="TypeScript" height="32"> <img src="./docs/stack/python.svg" alt="Python" height="32"> <img src="./docs/stack/php.svg" alt="PHP" height="32"> <img src="./docs/stack/csharp.svg" alt="C#" height="32"> <img src="./docs/stack/swift.svg" alt="Swift" height="32"> <img src="./docs/stack/lua.svg" alt="Lua" height="32"></td></tr>
+<tr><td><strong>Frontend</strong></td><td><img src="./docs/stack/react.svg" alt="React" height="32"> <img src="./docs/stack/vuedotjs.svg" alt="Vue.js" height="32"> <img src="./docs/stack/angular.svg" alt="Angular" height="32"> <img src="./docs/stack/nuxtdotjs.svg" alt="Nuxt" height="32"> <img src="./docs/stack/astro.svg" alt="Astro" height="32"> <img src="./docs/stack/quasar.svg" alt="Quasar" height="32"></td></tr>
+<tr><td><strong>UI &amp; tooling</strong></td><td><img src="./docs/stack/css3.svg" alt="CSS" height="32"> <img src="./docs/stack/sass.svg" alt="SCSS" height="32"> <img src="./docs/stack/tailwindcss.svg" alt="Tailwind CSS" height="32"> <img src="./docs/stack/pinia.svg" alt="Pinia" height="32"> <img src="./docs/stack/rxjs.svg" alt="RxJS" height="32"> <img src="./docs/stack/vite.svg" alt="Vite" height="32"></td></tr>
+<tr><td><strong>Backend</strong></td><td><img src="./docs/stack/nodedotjs.svg" alt="Node.js" height="32"> <img src="./docs/stack/laravel.svg" alt="Laravel" height="32"> <img src="./docs/stack/dotnet.svg" alt=".NET" height="32"> <img src="./docs/stack/django.svg" alt="Django" height="32"></td></tr>
+<tr><td><strong>Java</strong></td><td><img src="./docs/stack/openjdk.svg" alt="Java" height="32"> <img src="./docs/stack/springboot.svg" alt="Spring Boot" height="32"> <img src="./docs/stack/springsecurity.svg" alt="Spring Security" height="32"> <img src="./docs/stack/apachemaven.svg" alt="Maven" height="32"> <img src="./docs/stack/jdbc.svg" alt="JDBC" height="32"></td></tr>
+<tr><td><strong>Data</strong></td><td><img src="./docs/stack/postgresql.svg" alt="PostgreSQL" height="32"> <img src="./docs/stack/mysql.svg" alt="MySQL" height="32"> <img src="./docs/stack/mongodb.svg" alt="MongoDB" height="32"> <img src="./docs/stack/redis.svg" alt="Redis" height="32"> <img src="./docs/stack/sqlite.svg" alt="SQLite" height="32"> <img src="./docs/stack/liquibase.svg" alt="Liquibase" height="32"></td></tr>
+<tr><td><strong>Testing &amp; quality</strong></td><td><img src="./docs/stack/vitest.svg" alt="Vitest" height="32"> <img src="./docs/stack/playwright.svg" alt="Playwright" height="32"> <img src="./docs/stack/junit5.svg" alt="JUnit" height="32"> <img src="./docs/stack/sonar.svg" alt="Sonar" height="32"></td></tr>
+<tr><td><strong>Integration</strong></td><td><img src="./docs/stack/rest.svg" alt="REST APIs" height="32"> <img src="./docs/stack/rauc.svg" alt="RAUC" height="32"> <img src="./docs/stack/hawkbit.svg" alt="Eclipse hawkBit" height="32"></td></tr>
+<tr><td><strong>Delivery</strong></td><td><img src="./docs/stack/azuredevops.svg" alt="Azure DevOps" height="32"> <img src="./docs/stack/githubactions.svg" alt="GitHub Actions" height="32"> <img src="./docs/stack/gitlab.svg" alt="GitLab CI" height="32"> <img src="./docs/stack/confluence.svg" alt="Confluence" height="32"></td></tr>
+<tr><td><strong>Infrastructure</strong></td><td><img src="./docs/stack/linux.svg" alt="Linux" height="32"> <img src="./docs/stack/docker.svg" alt="Docker" height="32"> <img src="./docs/stack/proxmox.svg" alt="Proxmox" height="32"> <img src="./docs/stack/nginx.svg" alt="NGINX" height="32"> <img src="./docs/stack/openresty.svg" alt="OpenResty" height="32"></td></tr>
+<tr><td><strong>Cloud &amp; monitoring</strong></td><td><img src="./docs/stack/microsoftazure.svg" alt="Azure" height="32"> <img src="./docs/stack/grafana.svg" alt="Grafana" height="32"> <img src="./docs/stack/prometheus.svg" alt="Prometheus" height="32"></td></tr>
 </table>
 
 ## Work in production
@@ -54,7 +76,7 @@ I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and w
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/surzo18/device-ping"><img width="42%" src="https://raw.githubusercontent.com/surzo18/device-ping/main/docs/search.jpg" alt="Sensor selection"></a> <a href="https://github.com/surzo18/device-ping"><img width="42%" src="https://raw.githubusercontent.com/surzo18/device-ping/main/docs/sent.jpg" alt="Saved battery reading"></a></td>
-<td><strong><a href="https://github.com/surzo18/device-ping">Device Ping</a></strong><br><br>Search registered devices, validate a battery reading and inspect the saved result. The picker uses cursor pagination.<br><br>Laravel · React · TypeScript<br><a href="https://github.com/surzo18/device-ping/tree/main/backend/tests/Feature">API tests</a> · <a href="https://github.com/surzo18/device-ping/actions">CI</a></td>
+<td><strong><a href="https://github.com/surzo18/device-ping">Device Ping</a></strong><br><br>Search registered devices, validate a battery reading and inspect the saved result. The picker uses cursor pagination.<br><br>Laravel · React · TypeScript<br><a href="https://surzo18.github.io/device-ping/">Try the demo</a> · <a href="https://github.com/surzo18/device-ping/tree/main/backend/tests/Feature">API tests</a> · <a href="https://github.com/surzo18/device-ping/actions">CI</a></td>
 </tr>
 <tr>
 <td><a href="https://surzo18.github.io/game-of-life-parallel/"><img width="100%" src="https://raw.githubusercontent.com/surzo18/game-of-life-parallel/main/docs/board.jpg" alt="Interactive Game of Life board"></a></td>

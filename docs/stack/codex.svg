@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="32" viewBox="0 0 88 32" role="img" aria-labelledby="name">
+<title id="name">Codex</title>
+<desc>Text monogram</desc>
+<rect x=".5" y=".5" width="87" height="31" rx="8" fill="#102337" stroke="#30485f"/>
+<text x="19" y="21" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#8DE6F4">&gt;_</text>
+<text x="35" y="21" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="13" fill="#f3f8fd">Codex</text>
+</svg>
