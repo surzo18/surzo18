@@ -33,6 +33,12 @@ I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and w
 
 **DevOps** · I’ve delivered enterprise releases through Azure DevOps and worked on post-release support. I build CI/CD pipelines with GitHub Actions and GitLab CI. In my lab I run Docker on Linux, manage Proxmox and WireGuard, and use Grafana and Loki to investigate issues.
 
+<a href="https://surzo18.github.io/surzo18/"><img src="https://raw.githubusercontent.com/surzo18/surzo18/gh-pages/northwood/desktop.jpg" width="70%" alt="Northwood desktop dashboard with sample storage, backups and maintenance checks"></a> <a href="https://surzo18.github.io/surzo18/northwood/"><img src="https://raw.githubusercontent.com/surzo18/surzo18/gh-pages/northwood/mobile.jpg" width="25%" alt="Northwood mobile dashboard"></a>
+
+**[Northwood · Home server dashboard](https://surzo18.github.io/surzo18/)** · [Try the interactive demo](https://surzo18.github.io/surzo18/northwood/)
+
+I use Proxmox and LXC to separate media services, development tools and monitoring. This anonymized dashboard uses sample data. Try searching for a service with **Ctrl K**.
+
 ## Technology stack
 
 <table>
