@@ -2,7 +2,7 @@
 
 I’m **Adrián**, a senior full-stack engineer based in Slovakia with **7+ years in commercial software**. I design and ship web applications, integrate AI into products and run the infrastructure behind them.
 
-[LinkedIn](https://www.linkedin.com/in/adrian-mindek/) · [Engineering notes](AI-ENGINEERING.md) · [Selected projects](#selected-projects) · **Open to remote roles**
+[LinkedIn](https://www.linkedin.com/in/adrian-mindek/) · [Engineering notes](AI-ENGINEERING.md) · [Stack](#technology-stack) · [Selected projects](#selected-projects) · **Open to remote roles**
 
 ## AI development
 
@@ -17,6 +17,17 @@ I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and w
 **Architecture** · I’ve led frontend architecture for a global SaaS product. To keep releases moving during a Laravel 3 to 11 migration, I replaced legacy views incrementally, introduced Vue and moved the build from Webpack to Vite.
 
 **DevOps** · I’ve delivered enterprise releases through Azure DevOps and worked on post-release support. I build CI/CD pipelines with GitHub Actions and GitLab CI. In my lab I run Docker on Linux, manage Proxmox and WireGuard, and use Grafana and Loki to investigate issues.
+
+## Technology stack
+
+<table>
+<tr><td><strong>AI development</strong></td><td><img src="./docs/stack/openai.svg" alt="OpenAI" height="32"> <img src="./docs/stack/anthropic.svg" alt="Anthropic" height="32"> <img src="./docs/stack/ollama.svg" alt="Ollama" height="32"> <img src="./docs/stack/claude.svg" alt="Claude Code" height="32"></td></tr>
+<tr><td><strong>Frontend</strong></td><td><img src="./docs/stack/typescript.svg" alt="TypeScript" height="32"> <img src="./docs/stack/react.svg" alt="React" height="32"> <img src="./docs/stack/vuedotjs.svg" alt="Vue.js" height="32"> <img src="./docs/stack/nuxtdotjs.svg" alt="Nuxt" height="32"> <img src="./docs/stack/astro.svg" alt="Astro" height="32"> <img src="./docs/stack/tailwindcss.svg" alt="Tailwind CSS" height="32"></td></tr>
+<tr><td><strong>Backend</strong></td><td><img src="./docs/stack/nodedotjs.svg" alt="Node.js" height="32"> <img src="./docs/stack/php.svg" alt="PHP" height="32"> <img src="./docs/stack/laravel.svg" alt="Laravel" height="32"> <img src="./docs/stack/csharp.svg" alt="C#" height="32"> <img src="./docs/stack/dotnet.svg" alt=".NET" height="32"> <img src="./docs/stack/python.svg" alt="Python" height="32"></td></tr>
+<tr><td><strong>Data</strong></td><td><img src="./docs/stack/postgresql.svg" alt="PostgreSQL" height="32"> <img src="./docs/stack/mysql.svg" alt="MySQL" height="32"> <img src="./docs/stack/redis.svg" alt="Redis" height="32"> <img src="./docs/stack/sqlite.svg" alt="SQLite" height="32"></td></tr>
+<tr><td><strong>Delivery</strong></td><td><img src="./docs/stack/azuredevops.svg" alt="Azure DevOps" height="32"> <img src="./docs/stack/githubactions.svg" alt="GitHub Actions" height="32"> <img src="./docs/stack/gitlab.svg" alt="GitLab CI" height="32"> <img src="./docs/stack/docker.svg" alt="Docker" height="32"></td></tr>
+<tr><td><strong>Infrastructure</strong></td><td><img src="./docs/stack/linux.svg" alt="Linux" height="32"> <img src="./docs/stack/proxmox.svg" alt="Proxmox" height="32"> <img src="./docs/stack/grafana.svg" alt="Grafana" height="32"> <img src="./docs/stack/microsoftazure.svg" alt="Azure" height="32"></td></tr>
+</table>
 
 ## Work in production
 
@@ -52,7 +63,5 @@ I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and w
 </table>
 
 - [**Python in the classroom**](https://github.com/surzo18/python-course-sk) · Slovak lessons from two years of teaching programming.
-
-**Application stack** · TypeScript, Vue, Nuxt, React, Node.js, C# / .NET, PHP / Laravel, Python, PostgreSQL, MySQL and Redis.
 
 I work in English, Slovak and Czech. [Get in touch on LinkedIn](https://www.linkedin.com/in/adrian-mindek/).
