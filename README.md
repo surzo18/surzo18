@@ -34,17 +34,23 @@ I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and w
 <td width="50%"><strong><a href="https://github.com/surzo18/couchy-tv-open">Couchy TV Open</a></strong><br><br>I maintain this edition of Couchy Launcher for Android TV, with Jellyfin, video wallpapers and remote navigation.<br><br>Kotlin · Jetpack Compose<br><a href="https://github.com/surzo18/couchy-tv-open/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/surzo18/couchy-tv-open">Source</a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/surzo18/hangout-card-game#follow-an-order"><img width="100%" src="https://raw.githubusercontent.com/surzo18/hangout-card-game/main/resources/assets/imgs/mockups/playing-cards.png" alt="Hangout card game box and two playing cards"></a></td>
-<td width="50%"><strong><a href="https://github.com/surzo18/hangout-card-game">Hangout</a></strong><br><br>I made a physical card game and built its store. Follow an order from pickup point selection to Stripe webhooks and invoicing.<br><br>Laravel · Stripe · Packeta<br><a href="https://github.com/surzo18/hangout-card-game#follow-an-order">Explore the retired store</a> · <a href="https://github.com/surzo18/hangout-card-game">Source</a></td>
+<td width="50%"><a href="https://github.com/surzo18/hangout-card-game#mobile-checkout"><img width="100%" src="https://raw.githubusercontent.com/surzo18/hangout-card-game/main/screenshots/storefront.jpg" alt="Hangout storefront with an illustrated cast of party animals"></a></td>
+<td width="50%"><strong><a href="https://github.com/surzo18/hangout-card-game">Hangout</a></strong><br><br>I made a physical card game and built its store. Follow an order from pickup point selection to Stripe webhooks and invoicing.<br><br>Laravel · Stripe · Packeta<br><a href="https://github.com/surzo18/hangout-card-game#mobile-checkout">Checkout and admin screens</a> · <a href="https://github.com/surzo18/hangout-card-game">Source</a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://surzo18.github.io/framecraft-portfolio/en/"><img width="100%" src="https://raw.githubusercontent.com/surzo18/framecraft-portfolio/main/screenshots/projects.jpg" alt="Film portfolio with category filters"></a></td>
 <td width="50%"><strong><a href="https://github.com/surzo18/framecraft-portfolio">Framecraft</a></strong><br><br>A bilingual portfolio for a film editor. One content model powers both languages and generates static project pages.<br><br>Astro · TypeScript · Tailwind CSS<br><a href="https://surzo18.github.io/framecraft-portfolio/en/">Live demo</a> · <a href="https://github.com/surzo18/framecraft-portfolio">Source</a></td>
 </tr>
+<tr>
+<td align="center"><a href="https://github.com/surzo18/device-ping"><img width="42%" src="https://raw.githubusercontent.com/surzo18/device-ping/main/docs/search.jpg" alt="Sensor selection"></a> <a href="https://github.com/surzo18/device-ping"><img width="42%" src="https://raw.githubusercontent.com/surzo18/device-ping/main/docs/sent.jpg" alt="Saved battery reading"></a></td>
+<td><strong><a href="https://github.com/surzo18/device-ping">Device Ping</a></strong><br><br>Search registered devices, validate a battery reading and inspect the saved result. The picker uses cursor pagination.<br><br>Laravel · React · TypeScript<br><a href="https://github.com/surzo18/device-ping/tree/main/backend/tests/Feature">API tests</a> · <a href="https://github.com/surzo18/device-ping/actions">CI</a></td>
+</tr>
+<tr>
+<td><a href="https://surzo18.github.io/game-of-life-parallel/"><img width="100%" src="https://raw.githubusercontent.com/surzo18/game-of-life-parallel/main/docs/board.jpg" alt="Interactive Game of Life board"></a></td>
+<td><strong><a href="https://github.com/surzo18/game-of-life-parallel">Game of Life</a></strong><br><br>Step through a cellular automaton in the browser, then compare how three implementations split the grid across workers.<br><br>C# · C++ · TypeScript<br><a href="https://surzo18.github.io/game-of-life-parallel/">Interactive board</a> · <a href="https://github.com/surzo18/game-of-life-parallel">Source</a></td>
+</tr>
 </table>
 
-- [**Device Ping**](https://github.com/surzo18/device-ping) · Laravel API and React search with cursor pagination, [feature tests](https://github.com/surzo18/device-ping/tree/main/backend/tests/Feature) and [CI](https://github.com/surzo18/device-ping/actions).
-- [**Game of Life**](https://surzo18.github.io/game-of-life-parallel/) · Run the simulation and compare the [C#, C++ and TypeScript implementations](https://github.com/surzo18/game-of-life-parallel).
 - [**Python in the classroom**](https://github.com/surzo18/python-course-sk) · Slovak lessons from two years of teaching programming.
 
 **Application stack** · TypeScript, Vue, Nuxt, React, Node.js, C# / .NET, PHP / Laravel, Python, PostgreSQL, MySQL and Redis.
