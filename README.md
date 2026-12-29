@@ -40,20 +40,30 @@ I use Codex and Claude Code daily to trace unfamiliar code, reproduce bugs and w
 <tr><td><strong>Local AI</strong></td><td><img src="./docs/stack/ollama.svg" alt="Ollama" height="32"> <img src="./docs/stack/hermes.svg" alt="Hermes" height="32"> <img src="./docs/stack/whispercpp.svg" alt="whisper.cpp" height="32"></td></tr>
 <tr><td><strong>Languages</strong></td><td><img src="./docs/stack/typescript.svg" alt="TypeScript" height="32"> <img src="./docs/stack/python.svg" alt="Python" height="32"> <img src="./docs/stack/php.svg" alt="PHP" height="32"> <img src="./docs/stack/csharp.svg" alt="C#" height="32"> <img src="./docs/stack/swift.svg" alt="Swift" height="32"> <img src="./docs/stack/lua.svg" alt="Lua" height="32"></td></tr>
 <tr><td><strong>Frontend</strong></td><td><img src="./docs/stack/react.svg" alt="React" height="32"> <img src="./docs/stack/vuedotjs.svg" alt="Vue.js" height="32"> <img src="./docs/stack/angular.svg" alt="Angular" height="32"> <img src="./docs/stack/nuxtdotjs.svg" alt="Nuxt" height="32"> <img src="./docs/stack/astro.svg" alt="Astro" height="32"> <img src="./docs/stack/quasar.svg" alt="Quasar" height="32"></td></tr>
-<tr><td><strong>UI &amp; tooling</strong></td><td><img src="./docs/stack/css3.svg" alt="CSS" height="32"> <img src="./docs/stack/sass.svg" alt="SCSS" height="32"> <img src="./docs/stack/tailwindcss.svg" alt="Tailwind CSS" height="32"> <img src="./docs/stack/pinia.svg" alt="Pinia" height="32"> <img src="./docs/stack/rxjs.svg" alt="RxJS" height="32"> <img src="./docs/stack/vite.svg" alt="Vite" height="32"></td></tr>
+<tr><td><strong>Styling</strong></td><td><img src="./docs/stack/css3.svg" alt="CSS" height="32"> <img src="./docs/stack/sass.svg" alt="SCSS" height="32"> <img src="./docs/stack/tailwindcss.svg" alt="Tailwind CSS" height="32"> <img src="./docs/stack/bootstrap.svg" alt="Bootstrap" height="32"></td></tr>
+<tr><td><strong>UI &amp; tooling</strong></td><td><img src="./docs/stack/bootstrapui.svg" alt="Bootstrap UI" height="32"> <img src="./docs/stack/materialdesign.svg" alt="Material Icons" height="32"> <img src="./docs/stack/pinia.svg" alt="Pinia" height="32"> <img src="./docs/stack/rxjs.svg" alt="RxJS" height="32"> <img src="./docs/stack/vite.svg" alt="Vite" height="32"></td></tr>
 <tr><td><strong>Backend</strong></td><td><img src="./docs/stack/nodedotjs.svg" alt="Node.js" height="32"> <img src="./docs/stack/laravel.svg" alt="Laravel" height="32"> <img src="./docs/stack/dotnet.svg" alt=".NET" height="32"> <img src="./docs/stack/django.svg" alt="Django" height="32"></td></tr>
 <tr><td><strong>Java</strong></td><td><img src="./docs/stack/openjdk.svg" alt="Java" height="32"> <img src="./docs/stack/springboot.svg" alt="Spring Boot" height="32"> <img src="./docs/stack/springsecurity.svg" alt="Spring Security" height="32"> <img src="./docs/stack/apachemaven.svg" alt="Maven" height="32"> <img src="./docs/stack/jdbc.svg" alt="JDBC" height="32"></td></tr>
 <tr><td><strong>Data</strong></td><td><img src="./docs/stack/postgresql.svg" alt="PostgreSQL" height="32"> <img src="./docs/stack/mysql.svg" alt="MySQL" height="32"> <img src="./docs/stack/mongodb.svg" alt="MongoDB" height="32"> <img src="./docs/stack/redis.svg" alt="Redis" height="32"> <img src="./docs/stack/sqlite.svg" alt="SQLite" height="32"> <img src="./docs/stack/liquibase.svg" alt="Liquibase" height="32"></td></tr>
 <tr><td><strong>Testing &amp; quality</strong></td><td><img src="./docs/stack/vitest.svg" alt="Vitest" height="32"> <img src="./docs/stack/playwright.svg" alt="Playwright" height="32"> <img src="./docs/stack/junit5.svg" alt="JUnit" height="32"> <img src="./docs/stack/sonar.svg" alt="Sonar" height="32"></td></tr>
 <tr><td><strong>Integration</strong></td><td><img src="./docs/stack/rest.svg" alt="REST APIs" height="32"> <img src="./docs/stack/rauc.svg" alt="RAUC" height="32"> <img src="./docs/stack/hawkbit.svg" alt="Eclipse hawkBit" height="32"></td></tr>
-<tr><td><strong>Delivery</strong></td><td><img src="./docs/stack/azuredevops.svg" alt="Azure DevOps" height="32"> <img src="./docs/stack/githubactions.svg" alt="GitHub Actions" height="32"> <img src="./docs/stack/gitlab.svg" alt="GitLab CI" height="32"> <img src="./docs/stack/confluence.svg" alt="Confluence" height="32"></td></tr>
+<tr><td><strong>Delivery</strong></td><td><img src="./docs/stack/azuredevops.svg" alt="Azure DevOps" height="32"> <img src="./docs/stack/githubactions.svg" alt="GitHub Actions" height="32"> <img src="./docs/stack/gitlab.svg" alt="GitLab CI" height="32"></td></tr>
+<tr><td><strong>Knowledge</strong></td><td><img src="./docs/stack/confluence.svg" alt="Confluence" height="32"> <img src="./docs/stack/obsidian.svg" alt="Obsidian" height="32"></td></tr>
 <tr><td><strong>Infrastructure</strong></td><td><img src="./docs/stack/linux.svg" alt="Linux" height="32"> <img src="./docs/stack/docker.svg" alt="Docker" height="32"> <img src="./docs/stack/proxmox.svg" alt="Proxmox" height="32"> <img src="./docs/stack/nginx.svg" alt="NGINX" height="32"> <img src="./docs/stack/openresty.svg" alt="OpenResty" height="32"></td></tr>
 <tr><td><strong>Cloud &amp; monitoring</strong></td><td><img src="./docs/stack/microsoftazure.svg" alt="Azure" height="32"> <img src="./docs/stack/grafana.svg" alt="Grafana" height="32"> <img src="./docs/stack/prometheus.svg" alt="Prometheus" height="32"></td></tr>
 </table>
 
 ## Work in production
 
-[Vincario](https://vincario.com/) · [VIN Decoder](https://vindecoder.eu/) · [VIN Scanner](https://vincario.com/vin-scanner/) · [Refresher](https://refresher.sk/) · [Refresher News](https://news.refresher.sk/) · [SmartBooks](https://www.smartbooks.sk/)
+<p align="center">
+  <a href="https://vincario.com/"><img src="./docs/products/vincario.png" alt="Vincario" width="31%"></a>
+  <a href="https://vindecoder.eu/"><img src="./docs/products/decoder.png" alt="VIN Decoder" width="31%"></a>
+  <a href="https://vincario.com/vin-scanner/"><img src="./docs/products/scanner.png" alt="VIN Scanner" width="31%"></a>
+  <br>
+  <a href="https://refresher.sk/"><img src="./docs/products/refresher.png" alt="Refresher" width="31%"></a>
+  <a href="https://www.smartbooks.sk/"><img src="./docs/products/smartbooks.png" alt="SmartBooks" width="31%"></a>
+  <a href="https://news.refresher.sk/"><img src="./docs/products/news.png" alt="Refresher News" width="31%"></a>
+</p>
 
 ## Selected projects
 
