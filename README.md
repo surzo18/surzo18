@@ -61,20 +61,15 @@ I use Proxmox and LXC to separate media services, development tools and monitori
 
 ## Work in production
 
-**Latest website · [Infinity Fitclub](https://infinityfitclub.sk/)**
-
-I built a Slovak and English website for a gym in Kysucké Nové Mesto. Visitors can check class times, compare membership options and find out what to bring on their first visit.
-
-**Other products I’ve worked on**
-
 <p align="center">
-  <a href="https://vincario.com/"><img src="./docs/products/vincario.png" alt="Vincario" width="31%"></a>
-  <a href="https://vindecoder.eu/"><img src="./docs/products/decoder.png" alt="VIN Decoder" width="31%"></a>
-  <a href="https://vincario.com/vin-scanner/"><img src="./docs/products/scanner.png" alt="VIN Scanner" width="31%"></a>
+  <a href="https://infinityfitclub.sk/" title="Infinity Fitclub · Bilingual gym website"><img src="./docs/products/infinity.png" alt="Infinity Fitclub" width="23%"></a>
+  <a href="https://vincario.com/"><img src="./docs/products/vincario.png" alt="Vincario" width="23%"></a>
+  <a href="https://refresher.sk/"><img src="./docs/products/refresher.png" alt="Refresher" width="23%"></a>
+  <a href="https://www.smartbooks.sk/"><img src="./docs/products/smartbooks.png" alt="SmartBooks" width="23%"></a>
   <br>
-  <a href="https://refresher.sk/"><img src="./docs/products/refresher.png" alt="Refresher" width="31%"></a>
-  <a href="https://www.smartbooks.sk/"><img src="./docs/products/smartbooks.png" alt="SmartBooks" width="31%"></a>
-  <a href="https://news.refresher.sk/"><img src="./docs/products/news.png" alt="Refresher News" width="31%"></a>
+  <a href="https://vindecoder.eu/"><img src="./docs/products/decoder.png" alt="VIN Decoder" width="23%"></a>
+  <a href="https://news.refresher.sk/"><img src="./docs/products/news.png" alt="Refresher News" width="23%"></a>
+  <a href="https://vincario.com/vin-scanner/"><img src="./docs/products/scanner.png" alt="VIN Scanner" width="23%"></a>
 </p>
 
 ## Selected projects
