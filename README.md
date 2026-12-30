@@ -61,6 +61,12 @@ I use Proxmox and LXC to separate media services, development tools and monitori
 
 ## Work in production
 
+**Latest website · [Infinity Fitclub](https://infinityfitclub.sk/)**
+
+I built a Slovak and English website for a gym in Kysucké Nové Mesto. Visitors can check class times, compare membership options and find out what to bring on their first visit.
+
+**Other products I’ve worked on**
+
 <p align="center">
   <a href="https://vincario.com/"><img src="./docs/products/vincario.png" alt="Vincario" width="31%"></a>
   <a href="https://vindecoder.eu/"><img src="./docs/products/decoder.png" alt="VIN Decoder" width="31%"></a>
