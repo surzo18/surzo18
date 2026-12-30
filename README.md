@@ -2,7 +2,7 @@
 
 I’m **Adrián**, a senior full-stack engineer based in Slovakia with **7+ years in commercial software**. I design and ship web applications, integrate AI into products and run the infrastructure behind them.
 
-[LinkedIn](https://www.linkedin.com/in/adrian-mindek/) · [Engineering notes](AI-ENGINEERING.md) · [Stack](#technology-stack) · [Selected projects](#selected-projects) · **Open to remote roles**
+[Portfolio](https://somdeveloper.sk/) · [LinkedIn](https://www.linkedin.com/in/adrian-mindek/) · [Engineering notes](AI-ENGINEERING.md) · [Stack](#technology-stack) · [Selected projects](#selected-projects) · **Open to remote roles**
 
 ## Device updates and systems integration
 
