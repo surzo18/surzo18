@@ -56,7 +56,7 @@ I use Proxmox and LXC to separate media services, development tools and monitori
 <tr><td><strong>Delivery</strong></td><td><img src="./docs/stack/azuredevops.svg" alt="Azure DevOps" height="32"> <img src="./docs/stack/githubactions.svg" alt="GitHub Actions" height="32"> <img src="./docs/stack/gitlab.svg" alt="GitLab CI" height="32"></td></tr>
 <tr><td><strong>Knowledge</strong></td><td><img src="./docs/stack/confluence.svg" alt="Confluence" height="32"> <img src="./docs/stack/obsidian.svg" alt="Obsidian" height="32"></td></tr>
 <tr><td><strong>Infrastructure</strong></td><td><img src="./docs/stack/linux.svg" alt="Linux" height="32"> <img src="./docs/stack/docker.svg" alt="Docker" height="32"> <img src="./docs/stack/proxmox.svg" alt="Proxmox" height="32"> <img src="./docs/stack/nginx.svg" alt="NGINX" height="32"> <img src="./docs/stack/openresty.svg" alt="OpenResty" height="32"></td></tr>
-<tr><td><strong>Cloud &amp; monitoring</strong></td><td><img src="./docs/stack/microsoftazure.svg" alt="Azure" height="32"> <img src="./docs/stack/grafana.svg" alt="Grafana" height="32"> <img src="./docs/stack/prometheus.svg" alt="Prometheus" height="32"></td></tr>
+<tr><td><strong>Cloud &amp; monitoring</strong></td><td><img src="./docs/stack/microsoftazure.svg" alt="Azure" height="32"> <img src="./docs/stack/grafana.svg" alt="Grafana" height="32"> <img src="./docs/stack/prometheus.svg" alt="Prometheus" height="32"> <img src="./docs/stack/kibana.svg" alt="Kibana" height="32"></td></tr>
 </table>
 
 ## Work in production
